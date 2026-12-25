@@ -1,0 +1,1 @@
+import{j as e}from"./index-B0x85UXl.js";import{I as o}from"./InfoPage-B2h3hqcX.js";function t(){return e.jsx(o,{eyebrow:"Error 404",title:"Page not found",seo:{noindex:!0},children:e.jsx("p",{children:"The page you are looking for doesn’t exist or may have been moved."})})}export{t as default};
