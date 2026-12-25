@@ -1,1 +1,0 @@
-import{j as o}from"./index-BWclHlCt.js";import{I as e}from"./InfoPage-Dkxrpygf.js";function n(){return o.jsx(e,{eyebrow:"Error 404",title:"Page not found",children:o.jsx("p",{children:"The page you are looking for doesn’t exist or may have been moved."})})}export{n as default};
